@@ -11,7 +11,7 @@ export function Navigation({ currentPage, onNavigate }: NavigationProps) {
   const navItems = [
     { id: 'home' as Page, label: 'Home' },
     { id: 'ar' as Page, label: 'AR Experience' },
-    { id: 'demo' as Page, label: ' demo' },
+    { id: 'about' as Page, label: ' About' },
     { id: 'community' as Page, label: 'Community' },
     { id: 'gallery' as Page, label: 'Gallery' },
     { id: 'map' as Page, label: 'Map' },
